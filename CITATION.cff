@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the versioned Zenodo release once it has been published."
+title: "Thin Cloud Segmentation Platform"
+type: software
+authors:
+  - family-names: "Ansari"
+    given-names: "Faizan"
+version: "0.1.0"
+date-released: "2026-12-16"
+repository-code: "https://github.com/YOUR-USERNAME/YOUR-REPOSITORY"
+# Add doi: "10.xxxx/zenodo.xxxxxxx" after publishing the Zenodo record.

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+backend/model/*.keras
+backend/model/*.h5
+*.tif
+*.tiff
+*.dat
+frontend/node_modules/
+frontend/dist/
+.DS_Store
