@@ -1,4 +1,0 @@
-Before publishing, choose a license deliberately.
-Do not add an MIT license unless all contributors agree and you have rights to license the code.
-The software license does not grant rights to CloudSEN12+, Sentinel-2 assets, pretrained weights or third-party materials.
-If your university or course has rules about student project licensing, follow those first.
