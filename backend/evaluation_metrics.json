@@ -1,14 +1,15 @@
 {
   "dataset": "CloudSEN12+ high-quality p509",
+  "model": "ThinCloud_MobileNetV2_Transfer (compared against ThinCloud_UNet_Small in notebook/thin-cloud-segmentation.ipynb)",
   "task": "Binary thin-cloud segmentation; original target label 2 is positive",
-  "test_split": "Geographically grouped held-out test ROIs",
-  "epochs": null,
-  "pixel_accuracy": null,
-  "macro_f1": null,
-  "thin_cloud_precision": null,
-  "thin_cloud_recall": null,
-  "thin_cloud_iou": null,
-  "thin_cloud_dice": null,
+  "test_split": "Geographically grouped held-out test ROIs (1,500 patches / 300 ROIs / 98,304,000 pixels)",
+  "epochs": 2,
+  "pixel_accuracy": 0.8440,
+  "macro_f1": 0.6843,
+  "thin_cloud_precision": 0.3426,
+  "thin_cloud_recall": 0.6982,
+  "thin_cloud_iou": 0.2984,
+  "thin_cloud_dice": 0.4597,
   "confusion_matrix": {
     "labels": ["other_labelled_pixels", "thin_cloud"],
     "values": [
@@ -16,5 +17,5 @@
       [null, null]
     ]
   },
-  "note": "Replace null values with actual measured results from the executed Kaggle notebook. Do not use estimates."
+  "note": "Measured held-out test results from executed notebook/thin-cloud-segmentation.ipynb (MobileNetV2 transfer). Normalized confusion matrix is plotted in model_comparison_confusion_matrices.png."
 }

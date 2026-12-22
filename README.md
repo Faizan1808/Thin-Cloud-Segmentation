@@ -7,7 +7,7 @@ A research prototype for pixel-wise thin-cloud segmentation in Sentinel-2 GeoTIF
 ## Project at a glance
 
 - **Task:** Binary semantic segmentation — thin cloud versus other labelled pixels.
-- **Dataset:** CloudSEN12+ high-quality p509 subset (dataset access and exact source URL should be recorded in the research notebook).
+- **Dataset:** CloudSEN12+ high-quality p509 subset (`https://cloudsen12.github.io/`, Kaggle input: `mulinn/cloudsen12-plus-high`).
 - **Input:** 256 × 256 × 3 RGB tensor, channel order B04, B03, B02.
 - **Preprocessing:** digital numbers divided by 10,000 and clipped to [0, 1] (change the scale only when raster metadata confirms a different representation).
 - **Positive target:** original annotation label `2` (thin cloud).
@@ -37,7 +37,8 @@ thin-cloud-segmentation/
 │   ├── package.json
 │   ├── .env.example
 │   └── netlify.toml
-├── notebooks/
+├── notebook/
+│   ├── thin-cloud.ipynb
 │   └── thin_cloud_phase2_unet_mobilenetv2.ipynb
 ├── docs/
 │   ├── ARCHITECTURE.md
@@ -53,7 +54,7 @@ thin-cloud-segmentation/
 └── CITATION.cff
 ```
 
-The exact folder names may be adjusted to match the final code. Keep the notebook in `notebooks/`; keep the exported `.keras` file in `backend/model/` for the local deployment layout.
+The exact folder names may be adjusted to match the final code. Keep the notebooks in `notebook/`; keep the exported `.keras` file in `backend/model/` for the local deployment layout.
 
 ## Quick start
 
