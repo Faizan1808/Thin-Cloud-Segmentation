@@ -7,7 +7,10 @@ A research prototype for pixel-wise thin-cloud segmentation in Sentinel-2 GeoTIF
 ## Project at a glance
 
 - **Task:** Binary semantic segmentation — thin cloud versus other labelled pixels.
-- **Dataset:** CloudSEN12+ high-quality p509 subset (`https://cloudsen12.github.io/`, Kaggle input: `mulinn/cloudsen12-plus-high`).
+- **Dataset:** CloudSEN12+ high-quality p509 subset (`https://www.kaggle.com/datasets/mulinn/cloudsen12-plus-high`, portal: `https://cloudsen12.github.io/`).
+- **Kaggle Notebook:** `https://www.kaggle.com/code/faizan1808/thin-cloud-segmentation`
+- **Zenodo DOI:** `https://doi.org/10.5281/zenodo.25488156`
+- **Live Frontend:** `https://thin-cloud.netlify.app/`
 - **Input:** 256 × 256 × 3 RGB tensor, channel order B04, B03, B02.
 - **Preprocessing:** digital numbers divided by 10,000 and clipped to [0, 1] (change the scale only when raster metadata confirms a different representation).
 - **Positive target:** original annotation label `2` (thin cloud).
