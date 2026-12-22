@@ -3,7 +3,7 @@
   "model": "ThinCloud_MobileNetV2_Transfer (compared against ThinCloud_UNet_Small in notebook/thin-cloud-segmentation.ipynb)",
   "task": "Binary thin-cloud segmentation; original target label 2 is positive",
   "test_split": "Geographically grouped held-out test ROIs (1,500 patches / 300 ROIs / 98,304,000 pixels)",
-  "epochs": 15,
+  "epochs": 2,
   "pixel_accuracy": 0.8440,
   "macro_f1": 0.6843,
   "thin_cloud_precision": 0.3426,
