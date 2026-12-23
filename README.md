@@ -129,4 +129,6 @@ Record the exact dataset version/source, notebook revision, random seed, split d
 
 ## License and data
 
-The software license applies only to files owned by the project authors. It does not automatically grant rights to CloudSEN12+ data, Sentinel-2 imagery, pretrained weights or third-party assets. Review their respective terms before redistribution. Add a confirmed license before making the repository public.
+This project is licensed under the MIT License. You are free to use, modify, distribute, and reuse the project's source code in accordance with the terms of the MIT License.
+
+The MIT License applies to the software code developed by the project authors. Third-party datasets, Sentinel-2 imagery, pretrained weights, and other external assets remain subject to their respective licenses and usage terms.
